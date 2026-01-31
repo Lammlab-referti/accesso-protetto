@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8">
+  <title>Accesso riservato</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      text-align: center;
+      margin-top: 80px;
+    }
+    input {
+      padding: 8px;
+      font-size: 16px;
+    }
+    button {
+      padding: 8px 16px;
+      font-size: 16px;
+      margin-left: 5px;
+    }
+  </style>
+</head>
+<body>
+
+  <h2>Area riservata</h2>
+  <p>Inserire la password per accedere al file</p>
+
+  <input type="password" id="pwd" placeholder="Password">
+  <button onclick="check()">Accedi</button>
+
+  <div id="link" style="display:none; margin-top:20px;">
+    <a href="INCOLLA_LINK_FILE" target="_blank">
+      👉 Scarica il file
+    </a>
+  </div>
+
+<script>
+function check() {
+  if (document.getElementById("pwd").value === "708012") {
+    document.getElementById("link").style.display = "block";
+  } else {
+    alert("Password errata");
+  }
+}
+</script>
+
+</body>
+</html>
